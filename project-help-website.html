@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Project Help — student projects, reports, PPT presentations, websites, resumes and AI reels. Fully online, clear pricing, fast delivery. Send your topic and deadline to get a quote.">
+<meta name="keywords" content="student project help, mini project, project report, PPT presentation, website for students, resume design, AI reels, Belagavi">
+<meta property="og:title" content="Project Help — Projects, PPT, Reports & Websites">
+<meta property="og:description" content="Stuck on a project? Get help with projects, reports, presentations, websites and reels — fully online.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:,">
+<title>Project Help — Student Projects, PPT, Reports & Websites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Project Help","description":"Help with student projects, reports, PPT presentations, websites, resumes and AI reels. Fully online.","areaServed":"India","priceRange":"₹100–₹1,999+"}
+</script>
+<style>
+:root{
+  --bg:#f4f4ff; --surface:#ffffff; --surface2:#eceaff; --ink:#171233; --muted:#4c4670;
+  --line:#d8d2ff; --blue:#2563eb; --violet:#7c3aed; --violet2:#a855f7; --cyan:#06b6d4;
+  --grad:linear-gradient(120deg,#2563eb,#7c3aed 55%,#c026d3);
+  --good:#067647; --warn:#b54708; --shadow:0 18px 45px rgba(76,29,149,.16);
+  --radius:20px; --fs:17px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d0a24;--surface:#171233;--surface2:#20194a;--ink:#f3f1ff;--muted:#c6c0ec;--line:#372d73;--shadow:0 18px 45px rgba(0,0,0,.45)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:"Public Sans",system-ui,sans-serif;font-size:var(--fs);line-height:1.6;color:var(--ink);background:var(--bg);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:var(--violet)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:12px 18px;z-index:99}
+.skip:focus{left:12px;top:12px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;min-height:44px}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:1.2rem;flex:none}
+.nav nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav nav a{color:var(--muted);text-decoration:none;font-weight:600;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:10px}
+.nav nav a:hover{color:var(--ink);background:var(--surface2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:0;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 24px rgba(124,58,237,.35)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.text-size{display:flex;gap:6px}
+.text-size button{min-width:44px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
+/* hero */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -20% auto;height:560px;background:radial-gradient(closest-side,rgba(124,58,237,.28),transparent),radial-gradient(closest-side at 80% 20%,rgba(37,99,235,.25),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:700;font-size:.88rem;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:#12b76a;box-shadow:0 0 0 4px rgba(18,183,106,.2)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:18px 0 16px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:1.15rem;color:var(--muted);max-width:34em;margin:0 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-weight:600;font-size:.95rem}
+.trust b{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem;display:block}
+/* board mock */
+.board{background:var(--surface);border:1.5px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:20px;transform:rotate(1.2deg)}
+.board-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-weight:800}
+.board-head span{color:var(--muted);font-size:.85rem;font-weight:600}
+.task{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border:1.5px solid var(--line);border-radius:16px;margin-bottom:10px;background:var(--bg)}
+.task .ic{width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:800}
+.task b{display:block;line-height:1.3}
+.task small{color:var(--muted)}
+.tag{margin-left:auto;flex:none;font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:999px}
+.tag-done{background:rgba(18,183,106,.16);color:var(--good)}
+.tag-doing{background:rgba(124,58,237,.16);color:var(--violet)}
+.tag-next{background:var(--surface2);color:var(--muted)}
+.progress{height:10px;border-radius:99px;background:var(--surface2);overflow:hidden;margin-top:14px}
+.progress i{display:block;height:100%;width:78%;background:var(--grad);border-radius:99px}
+.board-foot{display:flex;justify-content:space-between;color:var(--muted);font-size:.88rem;font-weight:600;margin-top:8px}
+/* sections */
+section{padding:52px 0}
+.sec-head{max-width:42em;margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:10px}
+.sec-head p{color:var(--muted);margin:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{min-height:44px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--grad);color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:1.3rem}
+.card p{color:var(--muted);margin:0;flex:1}
+.card ul{margin:0;padding-left:1.15em;color:var(--muted);font-size:.95rem}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.45rem}
+.price span{color:var(--muted);font-size:.9rem;font-weight:600}
+.card .btn{margin-top:6px}
+.hidden{display:none!important}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:22px}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--grad);color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.15rem;margin-bottom:14px}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--muted);margin:0;font-size:.96rem}
+/* examples */
+.examples{background:var(--surface);border-block:1.5px solid var(--line)}
+.ex-list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:0;padding:0;list-style:none}
+.ex-list li{display:flex;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.ex-list .tick{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(124,58,237,.15);color:var(--violet);display:grid;place-items:center;font-weight:800;margin-top:2px}
+.ex-list b{display:block}
+.ex-list span{color:var(--muted);font-size:.94rem}
+/* request builder */
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.panel{background:var(--surface);border:1.5px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--shadow)}
+.field{margin-bottom:16px}
+label{display:block;font-weight:700;margin-bottom:6px}
+.hint{color:var(--muted);font-size:.88rem;font-weight:500}
+input,select,textarea{width:100%;min-height:48px;padding:11px 14px;border:1.5px solid var(--line);border-radius:13px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(6,182,212,.45);border-color:var(--cyan)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.urgency{border-radius:13px;padding:11px 14px;font-weight:700;font-size:.94rem;background:var(--surface2);color:var(--muted)}
+.urgency.hot{background:rgba(181,71,8,.14);color:var(--warn)}
+.urgency.ok{background:rgba(6,118,71,.13);color:var(--good)}
+.preview{background:#171233;color:#efeaff;border-radius:16px;padding:18px;white-space:pre-wrap;word-break:break-word;font-size:.96rem;line-height:1.65;min-height:220px;margin:0 0 16px}
+.panel h3{font-size:1.25rem;margin-bottom:6px}
+.panel .sub{color:var(--muted);margin:0 0 16px;font-size:.95rem}
+.copy-note{font-weight:700;color:var(--good);min-height:1.6em;margin:10px 0 0}
+/* faq */
+details{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:4px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800;padding:14px 0;min-height:48px;display:flex;align-items:center}
+details p{color:var(--muted);margin:0 0 16px}
+.cta-band{background:var(--grad);color:#fff;border-radius:28px;padding:44px 34px;text-align:center}
+.cta-band h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:10px}
+.cta-band p{opacity:.92;max-width:36em;margin:0 auto 24px}
+.cta-band .btn{background:#fff;color:#5b21b6}
+footer{border-top:1.5px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.94rem}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.wa-float{position:fixed;right:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);z-index:60;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:13px 20px;border-radius:999px;background:#25d366;color:#06351a;font-weight:800;text-decoration:none;box-shadow:0 12px 28px rgba(6,53,26,.35)}
+.wa-float:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.wa-float:hover{transform:none}}
+@media (max-width:900px){
+  .hero-grid,.builder{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .board{transform:none}
+}
+@media (max-width:600px){
+  .grid,.steps,.ex-list,.two{grid-template-columns:1fr}
+  section{padding:38px 0}
+  .hero{padding:36px 0 28px}
+  .nav{gap:8px}
+  .nav nav{display:none}
+  .logo{font-size:1.05rem}
+  .logo .byline{display:none}
+  .nav .btn{padding:10px 16px;min-height:44px}
+  .text-size{display:none}
+  .nav .btn{margin-left:auto}
+  .cta-band{padding:32px 20px}
+  .panel{padding:20px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">✓</span>Project&nbsp;Help</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a><a href="#how">How it works</a><a href="#examples">Project types</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="text-size" role="group" aria-label="Text size">
+      <button type="button" id="fsDown" aria-label="Smaller text">A−</button>
+      <button type="button" id="fsUp" aria-label="Larger text">A+</button>
+    </div>
+    <a class="btn btn-primary" href="#request">Start a request</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot" aria-hidden="true"></span> Open for new projects · Fully online, for everyone</span>
+      <h1>Stuck on a project? <span class="grad-text">Get it done, properly.</span></h1>
+      <p class="lede">Student projects, reports, PPT presentations, websites, resumes and AI reels — tell me your topic and deadline, get a clear price first, and receive work you can actually explain in viva.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#request">Build my request →</a>
+        <a class="btn btn-ghost" href="#services">See services &amp; prices</a>
+      </div>
+      <div class="trust">
+        <div><b>₹100</b>starting price</div>
+        <div><b>Same-day</b>PPT &amp; resume</div>
+        <div><b>2 days</b>website delivery</div>
+        <div><b>50%</b>advance, rest on delivery</div>
+      </div>
+    </div>
+    <div class="board" aria-label="Example project progress board">
+      <div class="board-head">Your project <span>live progress</span></div>
+      <div class="task"><span class="ic" style="background:#2563eb">1</span><div><b>Topic &amp; requirements</b><small>Shared by you</small></div><span class="tag tag-done">Done</span></div>
+      <div class="task"><span class="ic" style="background:#7c3aed">2</span><div><b>Code + report draft</b><small>Built &amp; tested</small></div><span class="tag tag-doing">Doing</span></div>
+      <div class="task"><span class="ic" style="background:#c026d3">3</span><div><b>PPT + viva notes</b><small>So you can explain it</small></div><span class="tag tag-next">Next</span></div>
+      <div class="progress" role="img" aria-label="78 percent complete"><i></i></div>
+      <div class="board-foot"><span>Progress</span><span>78%</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What I can help with</h2>
+      <p>Pick a service to start your request. Prices shown are starting prices — your final quote is confirmed before any payment, based on topic and deadline.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter services">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="student" aria-pressed="false">For students</button>
+      <button class="chip" data-filter="business" aria-pressed="false">For business</button>
+      <button class="chip" data-filter="fast" aria-pressed="false">Fast delivery</button>
+    </div>
+    <div class="grid" id="serviceGrid"></div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head"><h2>How it works</h2><p>Simple, online, no meeting needed. You always know the price and deadline before work starts.</p></div>
+    <div class="steps">
+      <div class="step"><h3>Send your topic</h3><p>Use the request builder below — service, topic, deadline and any format your college or client asked for.</p></div>
+      <div class="step"><h3>Get a clear quote</h3><p>Price and delivery date confirmed up front. No hidden charges added later.</p></div>
+      <div class="step"><h3>50% advance</h3><p>Pay half to start, half only when the work is delivered. Payment details are shared after you confirm.</p></div>
+      <div class="step"><h3>Delivery + explanation</h3><p>You get the files plus notes on how it works, so you can present and answer viva questions with confidence.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="examples" id="examples">
+  <div class="wrap">
+    <div class="sec-head"><h2>Project types I build</h2><p>Real systems in these styles — management systems, portals and booking apps with working code, reports and presentations.</p></div>
+    <ul class="ex-list">
+      <li><span class="tick">✓</span><div><b>Management systems</b><span>Hospital, bank, library, exam and inventory systems with modules, reports and search.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Campus &amp; feedback portals</b><span>Student complaint/feedback portals with admin dashboards and status tracking.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Booking systems</b><span>Photography studio, appointment and slot-booking apps with forms and listings.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Job &amp; application portals</b><span>Job listing, application and profile pages for web-technology projects.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Algorithms &amp; lab programs</b><span>Sorting, graphs, trees, shortest paths — with analysis, output and viva answers.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Reports &amp; documentation</b><span>Formatted project reports, diagrams, flowcharts and presentation decks.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="request">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Build your request</h2>
+      <p>Fill this in and send the ready-made message on WhatsApp to <b>+91 80882 97395</b>. The clearer your topic and deadline, the faster you get a quote.</p>
+    </div>
+    <div class="builder">
+      <form class="panel" id="reqForm">
+        <div class="field">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service"></select>
+        </div>
+        <div class="field">
+          <label for="topic">Your topic / title</label>
+          <input id="topic" name="topic" type="text" placeholder="e.g. Library Management System in C++" autocomplete="off">
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="deadline">Deadline</label>
+            <input id="deadline" name="deadline" type="date">
+          </div>
+          <div class="field">
+            <label for="name">Your name <span class="hint">(optional)</span></label>
+            <input id="name" name="name" type="text" placeholder="e.g. Priya" autocomplete="name">
+          </div>
+        </div>
+        <div class="field"><div class="urgency" id="urgency" aria-live="polite">Pick a deadline to see how much time we have.</div></div>
+        <div class="field">
+          <label for="details">Anything else? <span class="hint">Format, pages, slides, language, college guidelines…</span></label>
+          <textarea id="details" name="details" placeholder="e.g. 20-page report in college format + 10-slide PPT. Viva next week."></textarea>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="budget">Your budget <span class="hint">(optional, ₹)</span></label>
+          <input id="budget" name="budget" type="number" min="0" step="50" inputmode="numeric" placeholder="e.g. 1000">
+        </div>
+      </form>
+      <div class="panel">
+        <h3>Your message</h3>
+        <p class="sub">Updates as you type. Send it on WhatsApp to start — no sign-up needed.</p>
+        <p class="preview" id="preview" aria-live="polite"></p>
+        <a class="btn" id="waBtn" href="https://wa.me/918088297395" target="_blank" rel="noopener" style="width:100%;background:#25d366;color:#06351a;margin-bottom:10px">Send on WhatsApp →</a>
+        <button class="btn btn-ghost" type="button" id="copyBtn" style="width:100%">Copy my request instead</button>
+        <p class="copy-note" id="copyNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-head"><h2>Common questions</h2></div>
+    <details><summary>How much will my project cost?</summary><p>It depends on the topic, size and deadline. Small work starts at ₹100 (trial reel), resumes at ₹149, PPTs at ₹199 and websites at ₹999. For full projects and reports you get an exact quote after sharing your topic — before you pay anything.</p></details>
+    <details><summary>How fast can you deliver?</summary><p>PPTs and resumes can be same-day. Websites are typically ready in 2 days. Projects and reports depend on size — share your deadline in the request and you'll be told honestly whether it's possible.</p></details>
+    <details><summary>How does payment work?</summary><p>50% advance to start, remaining 50% on delivery. Payment details are shared only after your quote is confirmed — never pay anyone who asks before confirming your topic and price.</p></details>
+    <details><summary>Will I be able to explain the project in viva?</summary><p>Yes — that's the point. You get notes on how the project works, what each module does, and likely viva questions, so the work is yours to present, not just to submit.</p></details>
+    <details><summary>Do we need to meet in person?</summary><p>No. Everything is fully online — topic, files, revisions and delivery. This page is open to everyone, wherever you are.</p></details>
+    <details><summary>What if I need changes after delivery?</summary><p>Websites include 1 free revision. For other work, small fixes to match your format or guidelines are discussed at quote time so there are no surprises.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Your deadline is closer than it feels.</h2>
+      <p>Send your topic today and get a clear price and delivery date — then relax while it's built.</p>
+      <a class="btn" href="#request">Start my request →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b style="color:var(--ink)">Project Help</b> — projects, reports, PPT, websites &amp; reels. Fully online.</span>
+    <span>Open to everyone · Quote before payment · 50% advance, rest on delivery</span>
+    <span>WhatsApp: <a href="https://wa.me/918088297395" target="_blank" rel="noopener"><b>+91 80882 97395</b></a></span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918088297395?text=Hi%2C%20I%20need%20help%20with%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp at +91 80882 97395">Chat on WhatsApp</a>
+
+<script>
+var SERVICES=[
+ {id:"project",name:"Complete student project",cat:["student"],color:"#2563eb",icon:"M4 5h16v14H4z M8 9l3 3-3 3 M13 15h4",desc:"Working code for your mini or major project — built, tested and explained, not just dumped on you.",points:["Code that actually runs","Module-wise explanation","Viva questions & answers"],price:"Quote",priceNote:"after seeing your topic"},
+ {id:"report",name:"Project report & documentation",cat:["student"],color:"#7c3aed",icon:"M7 3h7l4 4v14H7z M14 3v4h4 M10 12h5 M10 16h5",desc:"Formatted report in your college format with diagrams, flowcharts, screenshots and references.",points:["Your college format","Diagrams & flowcharts","Print-ready PDF + editable file"],price:"Quote",priceNote:"by pages & deadline"},
+ {id:"ppt",name:"PPT presentation",cat:["student","fast"],color:"#c026d3",icon:"M4 4h16v11H4z M12 15v3 M8 21h8 M8 11l3-3 2 2 3-4",desc:"Clean, presentable slides for your project or seminar — designed to be spoken to, not read out.",points:["Same-day possible","Speaker notes option","Matches your report"],price:"₹199",priceNote:"starting · +notes ₹299"},
+ {id:"website",name:"Website for you or your business",cat:["business","fast"],color:"#0891b2",icon:"M4 5h16v14H4z M4 9h16 M7 7h.01 M10 7h.01",desc:"A fast, mobile-friendly website that makes your project or business look serious online.",points:["Ready in 2 days","1 free revision included","Works on phone & desktop"],price:"₹999",priceNote:"basic · standard ₹1,999"},
+ {id:"resume",name:"Resume design",cat:["student","fast"],color:"#059669",icon:"M7 3h7l4 4v14H7z M10 11h5 M10 15h5 M10 7h2",desc:"A sharp one-page resume that highlights your projects and skills for internships and placements.",points:["Same-day possible","ATS-friendly layout","PDF + editable file"],price:"₹149",priceNote:"starting"},
+ {id:"reel",name:"AI reel for your business",cat:["business","fast"],color:"#db2777",icon:"M5 4h14v16H5z M10 9l5 3-5 3z",desc:"Scroll-stopping AI video reels for shops, cafes and creators — try one first, then decide.",points:["Trial reel ₹100","Monthly packs available","Made for Instagram"],price:"₹100",priceNote:"trial reel"}
+];
+var grid=document.getElementById('serviceGrid');
+function iconSvg(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>'}
+SERVICES.forEach(function(s){
+  var card=document.createElement('article');
+  card.className='card'; card.dataset.cat=s.cat.join(' ');
+  card.innerHTML='<span class="ic" style="background:'+s.color+'">'+iconSvg(s.icon)+'</span>'
+    +'<h3>'+s.name+'</h3><p>'+s.desc+'</p><ul>'+s.points.map(function(p){return '<li>'+p+'</li>'}).join('')+'</ul>'
+    +'<div class="price"><b>'+s.price+'</b><span>'+s.priceNote+'</span></div>'
+    +'<button type="button" class="btn btn-ghost" data-pick="'+s.id+'">Request this →</button>';
+  grid.appendChild(card);
+});
+document.querySelectorAll('.chip').forEach(function(chip){
+  chip.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+    chip.setAttribute('aria-pressed','true');
+    var f=chip.dataset.filter;
+    document.querySelectorAll('.card').forEach(function(card){
+      card.classList.toggle('hidden', f!=='all' && card.dataset.cat.split(' ').indexOf(f)===-1);
+    });
+  });
+});
+/* request builder */
+var sel=document.getElementById('service');
+SERVICES.forEach(function(s){var o=document.createElement('option');o.value=s.id;o.textContent=s.name+' — '+s.price+(s.price==='Quote'?'':' onwards');sel.appendChild(o)});
+var other=document.createElement('option');other.value='other';other.textContent='Something else';sel.appendChild(other);
+var els={service:sel,topic:document.getElementById('topic'),deadline:document.getElementById('deadline'),name:document.getElementById('name'),details:document.getElementById('details'),budget:document.getElementById('budget')};
+var preview=document.getElementById('preview'),urgency=document.getElementById('urgency');
+function serviceName(){var s=SERVICES.filter(function(x){return x.id===sel.value})[0];return s?s.name:'Something else'}
+function fmtDate(v){if(!v)return '';var d=new Date(v+'T00:00:00');return d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}
+function update(){
+  var lines=['Hi, I need help with: '+serviceName()];
+  if(els.topic.value.trim())lines.push('Topic: '+els.topic.value.trim());
+  if(els.deadline.value)lines.push('Deadline: '+fmtDate(els.deadline.value));
+  if(els.details.value.trim())lines.push('Details: '+els.details.value.trim());
+  if(els.budget.value)lines.push('My budget: ₹'+Number(els.budget.value).toLocaleString('en-IN'));
+  if(els.name.value.trim())lines.push('— '+els.name.value.trim());
+  lines.push('Please share the price and delivery date. Thanks!');
+  preview.textContent=lines.join('\n');
+  document.getElementById('waBtn').href='https://wa.me/918088297395?text='+encodeURIComponent(preview.textContent);
+  if(!els.deadline.value){urgency.className='urgency';urgency.textContent='Pick a deadline to see how much time we have.';return}
+  var today=new Date();today.setHours(0,0,0,0);
+  var days=Math.round((new Date(els.deadline.value+'T00:00:00')-today)/86400000);
+  if(days<0){urgency.className='urgency hot';urgency.textContent='That date has passed — pick your real deadline.'}
+  else if(days===0){urgency.className='urgency hot';urgency.textContent='Due today — send the request now, urgent slots are limited.'}
+  else if(days<=2){urgency.className='urgency hot';urgency.textContent=days+(days===1?' day':' days')+' left — tight but possible for most work. Send it today.'}
+  else if(days<=7){urgency.className='urgency ok';urgency.textContent=days+' days left — comfortable for most projects, reports and websites.'}
+  else{urgency.className='urgency ok';urgency.textContent=days+' days left — plenty of time to do it well.'}
+}
+Object.keys(els).forEach(function(k){els[k].addEventListener('input',update);els[k].addEventListener('change',update)});
+var todayIso=new Date().toISOString().slice(0,10);els.deadline.min=todayIso;
+update();
+document.querySelectorAll('[data-pick]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    sel.value=btn.dataset.pick;update();
+    document.getElementById('request').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){els.topic.focus({preventScroll:true})},450);
+  });
+});
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var note=document.getElementById('copyNote');
+  function done(){note.textContent='Copied ✓ Now paste and send it on WhatsApp.'}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(preview.textContent).then(done,function(){fallback()})}
+  else fallback();
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=preview.textContent;document.body.appendChild(ta);
+    ta.select();try{document.execCommand('copy');done()}catch(e){note.textContent='Select the message above and copy it manually.'}
+    ta.remove();
+  }
+});
+/* text size for accessibility */
+var fs=17;
+function setFs(v){fs=Math.max(15,Math.min(21,v));document.documentElement.style.setProperty('--fs',fs+'px')}
+document.getElementById('fsUp').addEventListener('click',function(){setFs(fs+1)});
+document.getElementById('fsDown').addEventListener('click',function(){setFs(fs-1)});
+</script>
+</body>
+</html>
